@@ -85,3 +85,6 @@ nnoremap <Leader>f <esc>:Lex<cr>:vertical resize 30<cr>
 
 " Clear search highlight with clear screen command <C-l>
 nnoremap <silent> <C-l> :<C-u>nohlsearch<CR><C-l>
+
+" Disable auto excecution of vim command in file on start
+set nomodeline
